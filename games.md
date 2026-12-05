@@ -59,3 +59,4 @@
 | [Game 55](https://catan.ryanbuxton.dev/#r=3874949675765559a947b9773758568597a5639a48979a4479777865963a76) | Dec 3, 2026 | Andrew, Ryan, Will | Will |
 | [Game 56](https://catan.ryanbuxton.dev/#r=789879486787684866a34394b65252846498) | Dec 3, 2026 | Ryan, Will, Dylan, Mike, Andrew | Ryan |
 | [Game 57](https://catan.ryanbuxton.dev/#r=87ba8c46927564575a6392675395b67bb8b48a77b979846ac589b56) | Dec 3, 2026 | Ryan, Will, Dylan, Mike, Andrew | Ryan |
+| [Game 58](https://catan.ryanbuxton.dev/#r=a9a88548474aa4935979878a593a97a66869ac95a86a8a698789b9) | Dec 5, 2026 | Carli, Will, Ryan, Andrew | Carli |
