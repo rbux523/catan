@@ -404,5 +404,12 @@
     "players": ["Carli", "Will", "Ryan", "Andrew"],
     "winner": "Carli",
     "rolls": "a9a88548474aa4935979878a593a97a66869ac95a86a8a698789b9"
+  },
+  {
+    "id": 59,
+    "date": "2026-12-05",
+    "players": ["Carli", "Will", "Ryan", "Andrew"],
+    "winner": "Ryan",
+    "rolls": "5867a84b8765ab87b7ca58349772597baa438635894c76879676533"
   }
 ]
