@@ -20,5 +20,6 @@
     Promise.all([loadJson('avatars.json'),loadJson('games.json'),loadJson('players.json')]).then(([avatarData,games,profiles])=>{avatars=avatarData;const names=[...new Set(games.flatMap(game=>game.players))].sort((a,b)=>a.localeCompare(b));document.getElementById('players-grid').innerHTML=names.map(name=>{const player=profiles[name]||profiles.fallback;return `<a class="player" href="player.html?name=${encodeURIComponent(name)}"><img src="${encodeURI(player.icon)}" alt=""><span><span class="player-name">${escapeHtml(name)}</span><span class="player-avatar">${escapeHtml(player.avatar)}</span></span></a>`}).join('');render();document.querySelector('.page').classList.remove('is-loading')}).catch(()=>{error.hidden=false;count.hidden=true;document.querySelector('.page').classList.remove('is-loading')});
     search.addEventListener('input',render);
   </script>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ca1ae19ecb324b23b0e62c25a6b3bf55"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
