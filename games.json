@@ -418,5 +418,12 @@
     "players": ["Ryan", "Andrew", "Mike", "Will"],
     "winner": "Ryan",
     "rolls": "962a638675b62b2438c7c7a6562788547528397964469c7647a97765463645673666b7b9894787597"
+  },
+  {
+    "id": 61,
+    "date": "2026-12-10",
+    "players": ["Ryan", "Andrew", "Mike", "Will", "Jacob"],
+    "winner": "Ryan",
+    "rolls": "a88b7567b56776a999574c577aa52a7ab5394b3779569b65543b"
   }
 ]
