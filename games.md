@@ -66,3 +66,4 @@
 | [Game 62](https://catan.ryanbuxton.dev/#r=87a5c936986778966a6b679b68a86837777965abaa852856) | Dec 10, 2026 | Ryan, Andrew, Mike, Will, Jacob | Ryan |
 | [Game 63](https://catan.ryanbuxton.dev/index.html#r=a479786657989c353c64356b44a9a24a9a878276884a8779788373a87a96) | Dec 11, 2026 | Renee, Carli, Andrew, Ryan | Carli |
 | [Game 64](https://catan.ryanbuxton.dev/index.html#r=6b65a992b7864777ba92768488abaca32759963682bc9c4245aa886463a98778) | Dec 11, 2026 | Renee, Carli, Andrew, Ryan | Carli |
+| [Game 65](https://catan.ryanbuxton.dev/index.html#r=b84464495767486448c63b9747a7468724aaa7387587c3292467ba8a53) | Dec 12, 2026 | Devarsh, Ez, Andrew, Carli, Ryan | Ez |
